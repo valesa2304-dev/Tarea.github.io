@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Tarea 1, SEO, Etiquetas Web">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarea 1</title>
+    <link rel="stylesheet" href="/Tarea1/css/Style.css">
+</head>
+<body>
+
+    <h1>Etiquetas de estructura de sección</h1>
+
+    <section>
+        <h3>Utilización de etiquetas</h3>
+        <h1>Ejemplo de h1</h1>
+        <h2>Ejemplo de h2</h2>
+        <h3>Ejemplo de h3</h3>
+        <h4>Ejemplo de h4</h4>
+        <h5>Ejemplo de h5</h5>
+        <h6>Ejemplo de h6</h6>
+    </section>
+
+    <section>
+        <h3>Ejemplo con iframe</h3>
+        <iframe src="https://www.amazon.com/ref=nav_logo" width="700" height="500" frameborder="0"></iframe>
+    </section>
+
+ 
+
+      <h1>Etiquetas de estructura de grupo</h1>
+
+    <section>
+        <h2>Listas desordenadas</h2>
+        <ul>
+            <li>Manzana</li>
+            <li>Banano</li>
+            <li>Uva</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Listas ordenadas</h2>
+        <ol>
+            <li>Inicio</li>
+            <li>Medio</li>
+            <li>Final</li>
+        </ol>
+    </section>
+
+    <section>
+        <h2>Lista de descripción</h2>
+        <dl>
+            <dt>Primero</dt>
+            <dd>Primera descripción</dd>
+
+            <dt>Segundo</dt>
+            <dd>Segunda descripción</dd>
+
+            <dt>Tercero</dt>
+            <dd>Tercera descripción</dd>
+        </dl>
+    </section>
+
+    <section>
+        <h2>Figura con leyenda</h2>
+        <figure>
+            <img src="img/image.png" alt="Ejemplo de imagen">
+            <figcaption>Ejemplo de una imagen con su leyenda.</figcaption>
+        </figure>
+    </section>
+
+    <section>
+        <h2>Detalles y resumen</h2>
+        <details>
+            <summary>Haz clic para ver más información</summary>
+            <p>Este texto aparece al expandir el detalle. Se usa para mostrar información adicional.</p>
+        </details>
+    </section>
+
+    <section>
+        <h2>Diálogo</h2>
+        <dialog >
+            <p>Este es un ejemplo de diálogo.</p>
+        </dialog>
+        
+    </section>
+
+ 
+    
+    <h1>Ejemplos de etiquetas de texto en HTML</h1>
+
+    <section>
+        <h2>Párrafo y salto de línea</h2>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.<br>Ut enim ad minim veniam, quis nostrud exercitation
+            ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+    </section>
+
+    <section>
+        <h2>Texto preformateado</h2>
+        <pre>
+Lorem ipsum dolor sit amet,
+    consectetur adipiscing elit.
+        Integer nec odio.
+Praesent libero.
+        </pre>
+    </section>
+
+    <section>
+        <h2>Citas</h2>
+        <blockquote>
+            "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante."
+        </blockquote>
+        <p>Una cita en línea: <q>Lorem ipsum dolor sit amet</q> — <cite>Autor Desconocido</cite></p>
+    </section>
+
+    <section>
+        <h2>Definiciones y abreviaturas</h2>
+        <p>La palabra <dfn title="HyperText Markup Language">HTML</dfn> es fundamental en la web.</p>
+        <p>La abreviatura <abbr title="Organización de las Naciones Unidas">ONU</abbr> aparece frecuentemente en textos.</p>
+    </section>
+
+    <section>
+        <h2>Texto especial</h2>
+        <p><b>Lorem ipsum en negrita</b>, <strong>texto importante</strong>, <i>cursiva</i>, <em>énfasis</em>, <mark>texto
+                resaltado</mark>.</p>
+        <p><small>Texto pequeño con Lorem ipsum</small>, <del>Texto eliminado</del>, <ins>Texto insertado</ins>.</p>
+        <p>H<sub>2</sub>O (subíndice) — 2<sup>10</sup> = 1024 (superíndice).</p>
+    </section>
+
+    <section>
+        <h2>Fechas, datos y código</h2>
+        <p>Hoy es <time datetime="2025-09-24">24 de septiembre de 2025</time>.</p>
+        <p>Precio de producto: <data value="199.99">$199.99</data></p>
+        <p>Código en línea: <code>console.log("Lorem ipsum");</code></p>
+        <p>Pulsa <kbd>Ctrl</kbd> + <kbd>S</kbd> para guardar.</p>
+    </section>
+
+    <section>
+        <h2>Uso de <span> span</span></h2>
+        <p>Lorem ipsum dolor sit amet, <span style="color: blue; font-weight: bold;">Ta azulito</span> consectetur
+            adipiscing elit.</p>
+    </section>
+
+
+       <h1>Ejemplos de enlaces y mapas de imagen en HTML</h1>
+    <section>
+    <h2>Enlaces con a</h2>
+    <p>
+        Lorem ipsum dolor sit amet, 
+        <a href="https://gamerant.com/repo-how-save-your-manual-progress/" target="_blank">
+            visita este enlace
+        </a> 
+        para más información.
+    </p>
+    <p>
+        Puedes enlazar imágenes también:
+        <a href="https://gamerant.com/repo-how-save-your-manual-progress/" target="_blank">
+            <img src="/Tarea1/Html/img/repo.avif" alt="Imagen enlazada" style="width:150px; height:auto;">
+        </a>
+    </p>
+</section>
+
+<style>
+ 
+  .mapa-container {
+    position: relative;
+    display: inline-block;
+  }
+
+
+  .overlay {
+    position: absolute;
+    border: 2px dashed red;
+    pointer-events: none;
+  }
+
+  
+  .panel {
+    display: none;
+    margin: 20px 0;
+    padding: 12px 16px;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fff;
+  }
+
+  .panel:target {
+    display: block;
+  }
+
+  .volver {
+    display: inline-block;
+    margin-top: 10px;
+    text-decoration: none;
+    font-weight: 600;
+    color: #007bff;
+  }
+</style>
+
+<section id="mapa">
+  <h2>Mapa de imagen con map y area</h2>
+  <p>Haz clic en las áreas marcadas (rectángulo, círculo y triángulo):</p>
+
+  <div class="mapa-container">
+    <img src="img/toy%20story.jpg" width="600" height="300"
+         usemap="#mapa-ejemplo" alt="Mapa de imagen">
+
+    <div class="overlay" style="left:20px; top:20px; width:180px; height:100px;"></div>   <!-- Rectángulo -->
+    <div class="overlay" style="left:250px; top:100px; width:100px; height:100px; border-radius:50%;"></div>  <!-- Círculo -->
+    <div class="overlay" style="left:450px; top:60px; width:130px; height:120px; clip-path: polygon(0 0, 100% 0, 50% 100%);"></div> <!-- Triángulo -->
+  </div>
+
+  <map name="mapa-ejemplo">
+    <area shape="rect"   coords="20,20,200,120" href="#rectangulo" alt="Rectángulo">
+    <area shape="circle" coords="300,150,50"    href="#circulo"    alt="Círculo">
+    <area shape="poly"   coords="450,60,580,60,515,180" href="#triangulo" alt="Triángulo">
+  </map>
+</section>
+
+
+<section id="rectangulo" class="panel">
+  <h3>Rectángulo</h3>
+  <img src="img/toy%20story%202.jpg" alt="Toy Story 2" width="200">
+  <p><a class="volver" href="#mapa">← Volver a la imagen</a></p>
+</section>
+
+
+<section id="circulo" class="panel">
+  <h3>Círculo</h3>
+  <img src="img/toy%20story%203.jpg" alt="Toy Story 3" width="200">
+  <p><a class="volver" href="#mapa">← Volver a la imagen</a></p>
+</section>
+
+<section id="triangulo" class="panel">
+  <h3>Triángulo</h3>
+  <img src="img/toy%20story%204.jpg" alt="Toy Story 4" width="200">
+  <p><a class="volver" href="#mapa">← Volver a la imagen</a></p>
+</section>
+
+<section>
+  <h2> Etiquetas de Imagen</h2>
+
+ 
+  <h3>1. Imagen simple</h3>
+  <img src="img/cars.jpg" alt="Imagen Cars" width="300">
+
+ 
+  <h3>2. Imagen adaptable con <picture></h3>
+  <picture>
+    <source srcset="img/cars%203.jpg" media="(max-width: 600px)">
+    <source srcset="img/cars%202.jpg" media="(max-width: 1000px)">
+    <img src="img/cars.jpg" alt="Imagen Cars adaptable" width="300">
+  </picture>
+
+  
+  <h3>3. Imagen SVG</h3>
+  <img src="img/toy%20story%20svg.png" alt="Toy Story SVG" width="300">
+
+  <h3>4. Canvas con dibujo básico</h3>
+  <canvas id="miCanvas" width="300" height="150" style="border:1px solid #000"></canvas>
+</section>
+
+<script>
+ 
+  const canvas = document.getElementById("miCanvas");
+  const ctx = canvas.getContext("2d");
+  ctx.fillStyle = "blue";
+  ctx.fillRect(50, 50, 200, 50); 
+  ctx.fillStyle = "white";
+  ctx.font = "20px Arial";
+  ctx.fillText("hola canvas", 90, 80);
+</script>
+
+<section>
+  <h2> Etiquetas Multimedia</h2>
+
+
+  <h3>1. Audio básico</h3>
+  <audio controls>
+    <source src="media/Dame 4 de carne 1 de choclo, 2 de carne.mp3" type="audio/mp3">
+    Tu navegador no soporta la etiqueta de audio.
+  </audio>
+
+
+  <h3>2. Video con controles</h3>
+  <video controls width="400">
+    <source src="media/Toy Story 3 - Jessie et Woody vous souhaitent une bonne fête de la musique ! I Disney.mp4" type="video/mp4">
+    Tu navegador no soporta la etiqueta de video.
+  </video>
+
+
+  <h3>4. Video de YouTube con iframe</h3>
+  <iframe width="400" height="225" 
+    src="https://youtu.be/tVesHuKmh6A?si=FB3wKjqYrXSYoDHy" 
+    title="YouTube video player"
+    frameborder="0" allowfullscreen>
+  </iframe>
+</section>
+
+
+</body>
+</html>
